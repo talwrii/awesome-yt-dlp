@@ -22,6 +22,9 @@ Awesome resources about the youtube video downloader [yt-dlp](https://github.com
 ## Tools
 * [yt-bridge](https://github.com/baoyimin77/yt-bridge) - shell wrapper that health-checks a local bgutil PO-token provider before downloading (refuses to download blind if it is down) and uses a format selector that keeps vertical videos at 720p instead of silently falling back to 360p
 
+## Tools
+* [yt-bridge](https://github.com/baoyimin77/yt-bridge) - shell wrapper that health-checks a local bgutil PO-token provider before downloading (refuses to download blind if it is down) and uses a format selector that keeps vertical videos at 720p instead of silently falling back to 360p
+
 # Adding to this page
 This page is opinionates. This page is not a cookbook. It will try to have the best resources on a particular topic. Thought many topics.
 
